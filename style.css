@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f3f6fb;
+  color: #333;
+}
+
+.hero {
+  position: relative;
+  height: 40vh;
+  background: url('img/miami-orlando.webp') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-text {
+  position: relative;
+  z-index: 2;
+}
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.day {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.day h2 {
+  color: #0066cc;
+  margin-bottom: 10px;
+}
+
+.day img {
+  width: 100%;
+  height: 250px; /* tamanho fixo igual pra todas */
+  object-fit: cover; /* mantém o enquadramento bonito */
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+
+.btn-comprovante {
+  margin-top: 10px;
+  background: #0077ff;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-comprovante:hover {
+  background: #005fcc;
+}
+
+.comprovante-content {
+  display: none;
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #f0f4ff;
+  animation: fadeIn 0.4s ease;
+}
+
+.voo-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.voo-info img {
+  width: 60px;
+  height: auto;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0066cc;
+  color: white;
+  margin-top: 40px;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
